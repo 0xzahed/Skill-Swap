@@ -81,8 +81,8 @@ SkillSwap is an interactive platform for individuals to offer, learn, and trade 
 ### Installation
 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/skillswap.git
-cd skillswap
+git clone https://github.com/0xzahed/Skill-Swap.git
+cd Skill-Swap
 ```
 
 2. Install dependencies
